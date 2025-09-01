@@ -1,0 +1,11 @@
+
+
+
+
+{
+  "platformName": "Android",
+  "deviceName": "RZCWC123G0W",
+  "automationName": "UiAutomator2",
+  "app": "/home/techerudite/Downloads/app-debug.apk",
+  "appWaitActivity": "*"
+}
